@@ -77,4 +77,3 @@ The above conceptual security model are realized in Azure through the following 
 | Data Authorization     | Data authorization service | Custom service for evaluating application API calls  
 
 # Azure datascience Machine learning pipeline Secure Model
-![](https://github.com/madhavi-mal/azuredatasciencepipeline/blob/master/datascience-model-in-azure.png)
